@@ -1,0 +1,35 @@
+# ── SECRETS (NEVER commit these) ──
+.env
+.env.local
+.env.production
+credentials.json
+*.pem
+*.key
+
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# ── NODE / REACT ──
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
